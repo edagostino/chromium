@@ -1,0 +1,6 @@
+*.fasta
+*.fasta.fai
+*.fa
+*.fa.gz
+*.bam
+*.vcf.gz
